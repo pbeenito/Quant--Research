@@ -1,5 +1,7 @@
 # Quantitative Momentum Strategy
 
+![Momentum Strategy vs Buy & Hold - 2025](./equity_curve_2025.png)
+
 ## Overview
 
 This project investigates a systematic momentum-based equity strategy applied to a portfolio of five large-cap technology stocks:
