@@ -2,63 +2,74 @@
 
 Quantitative finance and systematic trading research.
 
-This repository contains quantitative research projects focused on systematic trading, financial data analysis, portfolio construction, and strategy evaluation.
+This repository contains quantitative research projects focused on systematic trading, financial data analysis, portfolio construction, backtesting, and risk analysis.
+
+The objective is to develop reproducible research projects using Python and to evaluate systematic strategies using both historical and out-of-sample data.
+
+---
 
 ## Projects
 
 ### 01. Quantitative Momentum Strategy
 
-A systematic momentum strategy applied to a portfolio of large-cap technology stocks.
+A systematic momentum strategy applied to a portfolio of five large-cap technology stocks:
 
-The project evaluates whether historical price momentum can be used to construct a portfolio that generates attractive risk-adjusted returns.
+- Apple (AAPL)
+- Microsoft (MSFT)
+- NVIDIA (NVDA)
+- Amazon (AMZN)
+- Meta Platforms (META)
 
-**Main topics:**
+The project investigates whether historical price momentum can be used to construct a portfolio with attractive risk-adjusted returns.
+
+**Main strategy:**
+
+- 60-day momentum signal
+- Top-2 stocks
+- Equal-weight portfolio
+- Daily rebalancing
+- In-Sample period: 2020–2024
+- Out-of-Sample period: 2025
+
+**Research includes:**
 
 - Financial data analysis
 - Return distributions
-- Momentum signals
+- Momentum signal construction
 - Portfolio construction
-- In-Sample backtesting
-- Out-of-Sample testing
+- Backtesting
+- Out-of-Sample validation
 - Robustness analysis
 - Drawdown analysis
+- Position analysis
 - Portfolio turnover
 - Transaction costs
 - Benchmark comparison
 
-**Assets:**
-
-- AAPL
-- MSFT
-- NVDA
-- AMZN
-- META
-
-**Strategy:**
-
-- 60-day momentum
-- Top-2 stocks
-- Equal-weight portfolio
-- Daily rebalancing
-
 [View project →](./01_Momentum_Strategy/)
 
-## Research Approach
+---
 
-The projects in this repository follow a systematic research framework:
+## Research Framework
+
+The projects in this repository follow a systematic research process:
 
 1. Data collection
 2. Exploratory data analysis
-3. Signal construction
-4. Portfolio construction
-5. Backtesting
-6. Out-of-Sample validation
-7. Robustness testing
-8. Risk analysis
-9. Transaction cost analysis
-10. Performance evaluation
+3. Statistical analysis
+4. Signal construction
+5. Portfolio construction
+6. Backtesting
+7. Out-of-Sample validation
+8. Robustness testing
+9. Risk analysis
+10. Transaction cost analysis
+11. Benchmark comparison
+12. Performance evaluation
 
-The goal is to emphasize reproducible research and realistic evaluation of systematic trading strategies.
+The focus is on reproducibility, risk-adjusted performance, and realistic evaluation of systematic trading strategies.
+
+---
 
 ## Tools
 
@@ -69,6 +80,10 @@ The goal is to emphasize reproducible research and realistic evaluation of syste
 - yfinance
 - Jupyter Notebook
 
+---
+
 ## Author
 
-Pablo Benito Candil
+**Pablo Benito Candil**
+
+Quantitative Finance & Systematic Trading Research
